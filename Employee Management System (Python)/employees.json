@@ -1,0 +1,24 @@
+[
+  {
+    "employee_id": "0251cse142",
+    "name": "Dheeraj Kumar",
+    "department": "Student",
+    "type": "fulltime",
+    "monthly_salary": 2000000.0
+  },
+  {
+    "employee_id": "0251cse413",
+    "name": "Ayush Pandey",
+    "department": "Student",
+    "type": "fulltime",
+    "monthly_salary": 3000000.0
+  },
+  {
+    "employee_id": "0251cse414",
+    "name": "Aviral",
+    "department": "Finance",
+    "type": "parttime",
+    "hourly_rate": 6000.0,
+    "hours_worked_per_month": 50000.0
+  }
+]
