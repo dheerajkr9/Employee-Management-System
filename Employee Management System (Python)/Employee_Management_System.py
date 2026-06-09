@@ -3,8 +3,6 @@ import json
 import os
 from abc import ABC, abstractmethod
 
-
-# CLASS 1: Employee (Abstract Base Class)
 class Employee(ABC):
     """Abstract base class for employees"""
 
@@ -57,7 +55,6 @@ class Employee(ABC):
         return f"Employee({self._employee_id}, {self._name})"
 
 
-# CLASS 2: FullTimeEmployee
 class FullTimeEmployee(Employee):
     """Full-time employee with monthly salary"""
 
@@ -92,7 +89,7 @@ class FullTimeEmployee(Employee):
         return data
 
 
-# CLASS 3: PartTimeEmployee
+
 class PartTimeEmployee(Employee):
     """Part-time employee with hourly rate"""
 
@@ -140,7 +137,7 @@ class PartTimeEmployee(Employee):
         return data
 
 
-# CLASS 4: Manager
+
 class Manager(FullTimeEmployee):
     """Manager with bonus"""
 
@@ -175,7 +172,6 @@ class Manager(FullTimeEmployee):
         return data
 
 
-# CLASS 5: Company
 class Company:
     """Company class to manage employees"""
 
@@ -296,7 +292,7 @@ class Company:
         print("="*60 + "\n")
 
 
-# MAIN CONSOLE INTERFACE
+
 def main():
     """Main console interface"""
     company = Company()
@@ -315,7 +311,7 @@ def main():
         choice = input("Enter your choice (1-7): ").strip()
 
         if choice == '1':
-            # Add Employee
+           
             try:
                 print("\nSelect Employee Type:")
                 print("1. Full-Time")
@@ -362,7 +358,7 @@ def main():
                 print(f"✗ Invalid input: {e}")
 
         elif choice == '2':
-            # Remove Employee
+
             emp_id = input("Enter Employee ID to remove: ").strip()
             if company.remove_employee(emp_id):
                 print(f"✓ Employee {emp_id} removed successfully!")
@@ -370,13 +366,13 @@ def main():
                 print(f"✗ Employee {emp_id} not found!")
 
         elif choice == '3':
-            # Display All Employees
+           
             print("\n" + "-"*60)
             company.display_all_employees()
             print("-"*60)
 
         elif choice == '4':
-            # Search Employee
+            
             search_type = input("Search by (1) ID or (2) Name? Enter 1 or 2: ").strip()
 
             if search_type == '1':
@@ -401,16 +397,16 @@ def main():
                 print("Invalid search type!")
 
         elif choice == '5':
-            # Calculate Total Payroll
+           
             total = company.calculate_total_payroll()
             print(f"\nTotal Monthly Payroll: ${total:,.2f}")
 
         elif choice == '6':
-            # Generate Payroll Report
+           
             company.generate_payroll_report()
 
         elif choice == '7':
-            # Exit
+            
             print("\nGoodbye!")
             break
 
